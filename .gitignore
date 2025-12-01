@@ -4,11 +4,17 @@ logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+<<<<<<< HEAD
 lerna-debug.log*
 
 # Diagnostic reports (https://nodejs.org/api/report.html)
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 
+=======
+pnpm-debug.log*
+lerna-debug.log*
+
+>>>>>>> 438c403 (module federation)
 # Runtime data
 pids
 *.pid
@@ -38,12 +44,19 @@ bower_components
 build/Release
 
 # Dependency directories
+<<<<<<< HEAD
 node_modules/
 jspm_packages/
 
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/
 
+=======
+remote/node_modules/
+host/node_modules/
+jspm_packages/
+
+>>>>>>> 438c403 (module federation)
 # TypeScript cache
 *.tsbuildinfo
 
@@ -53,6 +66,7 @@ web_modules/
 # Optional eslint cache
 .eslintcache
 
+<<<<<<< HEAD
 # Optional stylelint cache
 .stylelintcache
 
@@ -137,3 +151,47 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+=======
+# Optional stylel```
+# Node.js dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Package manager files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Debug and log files
+*.log
+debug.log
+
+# Cache directories
+.cache/
+.parcel-cache/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Test coverage reports
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+>>>>>>> 438c403 (module federation)
